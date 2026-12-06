@@ -1,0 +1,38 @@
+.guilds-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.guild-row {
+  padding-bottom: 8px;
+  border-bottom: 1px solid #222;
+}
+
+.guild-row:last-child {
+  border-bottom: 0;
+}
+
+.guild-name {
+  font-weight: bold;
+  color: var(--link);
+  text-decoration: none;
+}
+
+.guild-name:hover {
+  color: var(--link-hover);
+}
+
+.guild-meta {
+  margin: 4px 0 6px;
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.article-meta {
+  margin: 0 0 8px;
+  font-size: 0.85em;
+  color: var(--muted);
+}
+
+
